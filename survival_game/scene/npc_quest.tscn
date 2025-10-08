@@ -1,0 +1,332 @@
+[gd_scene load_steps=3 format=3 uid="uid://u3glussg0t2h"]
+
+[ext_resource type="Script" uid="uid://cgpforv533bq4" path="res://scripts/npc_quest.gd" id="1_dv85n"]
+[ext_resource type="Texture2D" uid="uid://c2b774lfcjab1" path="res://art/environment/inventory-slot.png" id="1_ie5ly"]
+
+[node name="npc_quest" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_dv85n")
+
+[node name="quest1_ui" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="quest1_ui"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 2.0
+offset_right = 132.0
+offset_bottom = 26.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="quest1_ui"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 11.0
+offset_right = 165.0
+offset_bottom = 84.0
+scale = Vector2(0.4, 0.4)
+text = "Find 3 sticks and store it to your Inventory?"
+
+[node name="yesButton1" type="Button" parent="quest1_ui"]
+modulate = Color(0.384314, 0.952941, 0.121569, 1)
+layout_mode = 0
+offset_left = 43.0
+offset_top = 29.0
+offset_right = 77.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+mouse_default_cursor_shape = 2
+keep_pressed_outside = true
+text = "yes"
+
+[node name="noButton1" type="Button" parent="quest1_ui"]
+modulate = Color(1, 0.0745098, 0, 1)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 29.0
+offset_right = 85.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+keep_pressed_outside = true
+text = "no"
+
+[node name="quest3_ui3" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="quest3_ui3"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 2.0
+offset_right = 132.0
+offset_bottom = 26.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="quest3_ui3"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 11.0
+offset_right = 165.0
+offset_bottom = 84.0
+scale = Vector2(0.4, 0.4)
+text = "Kill 5 Enemy Slimes and store it in your Inventory ?"
+
+[node name="yesButton3" type="Button" parent="quest3_ui3"]
+modulate = Color(0.384314, 0.952941, 0.121569, 1)
+layout_mode = 0
+offset_left = 43.0
+offset_top = 29.0
+offset_right = 77.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+text = "yes"
+
+[node name="noButton3" type="Button" parent="quest3_ui3"]
+modulate = Color(1, 0.0745098, 0, 1)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 29.0
+offset_right = 85.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+text = "no"
+
+[node name="no_quest" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="no_quest"]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 3.0
+offset_right = 133.0
+offset_bottom = 27.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="no_quest"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 13.0
+offset_right = 180.0
+offset_bottom = 86.0
+scale = Vector2(0.4, 0.4)
+text = "no current quest please come back later!"
+
+[node name="finished_quest" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="finished_quest"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 3.0
+offset_right = 132.0
+offset_bottom = 27.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker:"
+
+[node name="Text" type="RichTextLabel" parent="finished_quest"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 15.0
+offset_right = 166.0
+offset_bottom = 88.0
+scale = Vector2(0.4, 0.4)
+text = "Goodjob!!! Thank you so much!!"
+
+[node name="finished_quest1" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -60.0
+offset_right = 38.0
+offset_bottom = -18.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+metadata/_edit_group_ = true
+
+[node name="Name" type="RichTextLabel" parent="finished_quest1"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 3.0
+offset_right = 132.0
+offset_bottom = 27.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker:"
+
+[node name="Text" type="RichTextLabel" parent="finished_quest1"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 15.0
+offset_right = 166.0
+offset_bottom = 88.0
+scale = Vector2(0.4, 0.4)
+text = "Goodjob on completing Quest 1!
+"
+
+[node name="finished_quest2" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -38.0
+offset_top = -57.0
+offset_right = 37.0
+offset_bottom = -15.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+metadata/_edit_group_ = true
+
+[node name="Name" type="RichTextLabel" parent="finished_quest2"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 3.0
+offset_right = 132.0
+offset_bottom = 27.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker:"
+
+[node name="Text" type="RichTextLabel" parent="finished_quest2"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 15.0
+offset_right = 166.0
+offset_bottom = 88.0
+scale = Vector2(0.4, 0.4)
+text = "Amazing!! you've complete Quest 2!"
+
+[node name="quest2_ui2" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="quest2_ui2"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 2.0
+offset_right = 132.0
+offset_bottom = 26.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="quest2_ui2"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 11.0
+offset_right = 165.0
+offset_bottom = 84.0
+scale = Vector2(0.4, 0.4)
+text = "Pick up 3 apples and store in your Inventory ?"
+
+[node name="yesButton2" type="Button" parent="quest2_ui2"]
+modulate = Color(0.384314, 0.952941, 0.121569, 1)
+layout_mode = 0
+offset_left = 43.0
+offset_top = 29.0
+offset_right = 77.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+text = "yes"
+
+[node name="noButton2" type="Button" parent="quest2_ui2"]
+modulate = Color(1, 0.0745098, 0, 1)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 29.0
+offset_right = 85.0
+offset_bottom = 60.0
+scale = Vector2(0.35, 0.35)
+text = "no"
+
+[node name="ongoing_quest" type="NinePatchRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_ie5ly")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="ongoing_quest"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 2.0
+offset_right = 132.0
+offset_bottom = 26.0
+scale = Vector2(0.5, 0.5)
+text = "	Worker Quest:"
+
+[node name="Text" type="RichTextLabel" parent="ongoing_quest"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 11.0
+offset_right = 165.0
+offset_bottom = 84.0
+scale = Vector2(0.4, 0.4)
+text = "Ongoing Quest!"
+
+[connection signal="pressed" from="quest1_ui/yesButton1" to="." method="_on_yes_button_1_pressed"]
+[connection signal="pressed" from="quest1_ui/noButton1" to="." method="_on_no_button_1_pressed"]
+[connection signal="pressed" from="quest3_ui3/yesButton3" to="." method="_on_yes_button_3_pressed"]
+[connection signal="pressed" from="quest3_ui3/noButton3" to="." method="_on_no_button_3_pressed"]
+[connection signal="pressed" from="quest2_ui2/yesButton2" to="." method="_on_yes_button_2_pressed"]
+[connection signal="pressed" from="quest2_ui2/noButton2" to="." method="_on_no_button_2_pressed"]

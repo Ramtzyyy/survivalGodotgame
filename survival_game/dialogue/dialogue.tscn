@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxsmgbix5pugg"]
+
+[ext_resource type="Texture2D" uid="uid://c2b774lfcjab1" path="res://art/environment/inventory-slot.png" id="1_k0ki1"]
+[ext_resource type="Script" uid="uid://kl5d2kyngyb" path="res://dialogue/dialogueplayer.gd" id="1_vigd0"]
+
+[node name="Dialogue" type="Control"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_vigd0")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = -37.0
+offset_top = -68.0
+offset_right = 38.0
+offset_bottom = -26.0
+texture = ExtResource("1_k0ki1")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="Name" type="RichTextLabel" parent="NinePatchRect"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.0
+offset_right = 94.0
+offset_bottom = 24.0
+scale = Vector2(0.5, 0.5)
+text = "Name:"
+
+[node name="Text" type="RichTextLabel" parent="NinePatchRect"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 5.0
+offset_top = 11.0
+offset_right = 176.0
+offset_bottom = 84.0
+scale = Vector2(0.4, 0.4)
+text = "Chatting...."

@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://cqe7few5w2pi1"]
+
+[ext_resource type="AudioStream" uid="uid://x4oy62gnp2ek" path="res://art/Walen - Gameboy (freetouse.com).mp3" id="1_44uex"]
+[ext_resource type="Script" uid="uid://b8i780yd68lhi" path="res://musicBgm.gd" id="2_01f4p"]
+
+[node name="music_bgm" type="AudioStreamPlayer"]
+stream = ExtResource("1_44uex")
+script = ExtResource("2_01f4p")
